@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qkrwnsdud09.github.io/ccus-limewater-analyzer/sitemap.xml
